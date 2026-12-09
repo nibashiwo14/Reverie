@@ -1,0 +1,14 @@
+local url = "https://raw.githubusercontent.com/nibashiwo14/Reverie/main/"
+
+local places = {
+    [4637668954] = true,
+}
+
+local id = game.PlaceId
+if not places[id] then return end
+local ok, src = pcall(game.HttpGet, game, url .. "games/" .. id .. ".luau")
+if not ok or type(src) ~= "string" then return end
+local c = loadstring(src)
+if c then
+    c()
+end
