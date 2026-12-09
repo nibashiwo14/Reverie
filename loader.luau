@@ -2,9 +2,9 @@ local url = "https://raw.githubusercontent.com/nibashiwo14/Reverie/main/"
 
 local places = {
     [4637668954] = true,
-    [5104202731] = true,
-    [13822562292] = true,
-    [891852901] = true,
+    [5104202731] = false,
+    [13822562292] = false,
+    [891852901] = false,
 }
 
 local id = game.PlaceId
