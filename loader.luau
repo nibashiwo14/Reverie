@@ -5,6 +5,7 @@ local places = {
     [5104202731] = false,
     [13822562292] = false,
     [891852901] = false,
+    [137228775845999] = false,
 }
 
 local id = game.PlaceId
